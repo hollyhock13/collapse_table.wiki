@@ -8,25 +8,27 @@ https://www.python.org/ftp/python/3.10.1/python-3.10.1-amd64.exe
 ## 3) pip install biom-format
 biom安装失败，需要安装依赖：
 ### a、C++ build tool
-building 'biom._filter' extension
-  error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+> building 'biom._filter' extension
+>   error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
 
 链接：
 https://visualstudio.microsoft.com/zh-hans/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16
 
 ## 4）安装成功后，运行
 python collapse_table.py
-报错找不到Hashable/Iterable：
+> 报错找不到Hashable/Iterable：
 
 **解决方案一**
-***
 ### a-fix：
 XXX\python3\Lib\site-packages\biom路径下
 biom中table.py中修改如下：
 
 `# from collections import defaultdict, Hashable, Iterable`
+
 `from collections import defaultdict`
+
 `from collections.abc import Hashable, Iterable`
+
 `#`
 
 ### b-fix：
@@ -40,12 +42,10 @@ biom中_filter.pyx修改如下：
 ***
 
 **解决方案二**
-
-***
 修改python安装目录下：
 xxx/Lib/collections/__init__.py   文件增加from _collections_abc import * 
 
-如下：
+> 如下：
 
 `# For backwards compatibility, continue to make the collections ABCs`
 
@@ -54,6 +54,7 @@ xxx/Lib/collections/__init__.py   文件增加from _collections_abc import *
 `from _collections_abc import *`
 
 `import _collections_abc`
+
 
 `***`
 
