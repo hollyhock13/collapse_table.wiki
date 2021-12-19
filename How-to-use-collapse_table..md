@@ -23,6 +23,7 @@ python collapse_table.py
 ### a-fix：
 XXX\python3\Lib\site-packages\biom路径下
 biom中table.py中修改如下：
+
 `# from collections import defaultdict, Hashable, Iterable`
 `from collections import defaultdict`
 `from collections.abc import Hashable, Iterable`
@@ -31,6 +32,7 @@ biom中table.py中修改如下：
 ### b-fix：
 XXX\python3\Lib\site-packages\biom路径下
 biom中_filter.pyx修改如下：
+
 `# from collections import Iterable`
 `from collections.abc import Hashable, Iterable`
 `#`
@@ -42,7 +44,9 @@ biom中_filter.pyx修改如下：
 ***
 修改python安装目录下：
 xxx/Lib/collections/__init__.py   文件增加from _collections_abc import * 
+
 如下：
+
 `# For backwards compatibility, continue to make the collections ABCs`
 `# available through the collections module.`
 `from _collections_abc import *`
