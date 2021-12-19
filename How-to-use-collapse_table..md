@@ -22,14 +22,10 @@ python collapse_table.py
 ### a-fix：
 XXX\python3\Lib\site-packages\biom路径下
 biom中table.py中修改如下：
-
-`# from collections import defaultdict, Hashable, Iterable`
-
-`from collections import defaultdict`
-
-`from collections.abc import Hashable, Iterable`
-
-`#`
+> # from collections import defaultdict, Hashable, Iterable
+> from collections import defaultdict
+> from collections.abc import Hashable, Iterable
+> #
 
 ### b-fix：
 XXX\python3\Lib\site-packages\biom路径下
