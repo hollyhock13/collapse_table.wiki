@@ -18,6 +18,18 @@ https://visualstudio.microsoft.com/zh-hans/thank-you-downloading-visual-studio/?
 
 ## 4）安装成功后，运行
 python collapse_table.py
+
+>   File "E:\pcode\python3\lib\site-packages\biom\table.py", line 185, in <module>
+>     from collections import defaultdict, Hashable, Iterable
+> ImportError: cannot import name 'Hashable' from 'collections' (E:\pcode\python3\lib\collections\__init__.py)
+
+> During handling of the above exception, another exception occurred:
+
+> Traceback (most recent call last):
+>   File "E:\pcode\Far\collapse_table.py", line 70, in <module>
+>     if e.message != 'No module named %s'%(name):
+> AttributeError: 'ImportError' object has no attribute 'message'
+
 > 报错找不到Hashable/Iterable：
 
 **解决方案一**
