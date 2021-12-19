@@ -91,3 +91,27 @@ xxx/Lib/collections/__init__.py   文件增加from _collections_abc import *
 [https://www.anaconda.com/products/individual](https://www.anaconda.com/products/individual)
 
 [http://www.noobyard.com/article/p-xeglcjqw-dc.html](http://www.noobyard.com/article/p-xeglcjqw-dc.html)
+
+# Mac OS:
+1. pip install bumpy 
+2. pip install biom-format.
+fail
+3. 
+[https://zhuanlan.zhihu.com/p/350656697](https://zhuanlan.zhihu.com/p/350656697)
+brew reinstall gettext
+brew reinstall pcre2
+brew update 
+brew doctor 
+
+python3  -m pip install  --upgrade pip
+(upgrade Xcode)
+brew install --build-from-source gcc
+
+4. brew install hdf5 
+
+5. pip install h5py
+HDF5_DIR=/opt/homebrew/Cellar/hdf5/1.12.1  pip install --no-binary=h5py h5py
+
+6. pip install biom-format.
+
+then success!
