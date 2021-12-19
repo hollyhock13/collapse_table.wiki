@@ -43,11 +43,11 @@ biom中_filter.pyx修改如下：
 修改python安装目录下：
 xxx/Lib/collections/__init__.py   文件增加from _collections_abc import * 
 如下：
-# For backwards compatibility, continue to make the collections ABCs
-# available through the collections module.
-from _collections_abc import *
-import _collections_abc
-***
+`# For backwards compatibility, continue to make the collections ABCs`
+`# available through the collections module.`
+`from _collections_abc import *`
+`import _collections_abc`
+`***`
 
 
 # Run
