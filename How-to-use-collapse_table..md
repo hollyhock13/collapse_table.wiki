@@ -33,8 +33,8 @@ biom中table.py中修改如下：
 XXX\python3\Lib\site-packages\biom路径下
 biom中_filter.pyx修改如下：
 
-`# from collections import Iterable`
-`from collections.abc import Hashable, Iterable`
+`# from collections import Iterable` 
+`from collections.abc import Hashable, Iterable` 
 `#`
 
 ***
