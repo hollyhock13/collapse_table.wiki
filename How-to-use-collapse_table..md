@@ -85,5 +85,5 @@ xxx/Lib/collections/__init__.py   文件增加from _collections_abc import *
 ***
 
 
-#
+# 参考
 [https://issuehunt.io/r/wemake-services/wemake-python-styleguide/issues/2053](https://issuehunt.io/r/wemake-services/wemake-python-styleguide/issues/2053)
