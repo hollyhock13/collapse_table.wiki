@@ -1,12 +1,33 @@
 # Install
-windows上安装python
+## 1) windows上安装python 3.10.1
+链接：
+https://www.python.org/ftp/python/3.10.1/python-3.10.1-amd64.exe
 
-pip install numpy 
+## 2) pip install numpy 
 
-pip install biom-format
-
-C++
+## 3) pip install biom-format
+biom安装失败，需要安装依赖：
+### a、C++ build tool
 building 'biom._filter' extension
   error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+链接：
+https://visualstudio.microsoft.com/zh-hans/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16
+
+## 4）安装成功后，运行
+python collapse_table.py
+报错找不到Hashable/Iterable：
+
+### a-fix：
+
+
+### b-fix：
+XXX\python3\Lib\site-packages\biom路径下
+biom中_filter.pyx修改如下：
+`# from collections import Iterable`
+`from collections.abc import Hashable, Iterable`
+`#`
+
+
 
 # Run
