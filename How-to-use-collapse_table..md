@@ -5,7 +5,9 @@ https://www.python.org/ftp/python/3.10.1/python-3.10.1-amd64.exe
 
 ## 2) pip install numpy 
 
-## 3) pip install biom-format
+## 3) pip install easycython
+
+## 4) pip install biom-format
 biom安装失败，需要安装依赖：
 ### a、C++ build tool
 > building 'biom._filter' extension
@@ -22,18 +24,29 @@ python collapse_table.py
 ### a-fix：
 XXX\python3\Lib\site-packages\biom路径下
 biom中table.py中修改如下：
-> # from collections import defaultdict, Hashable, Iterable
-> from collections import defaultdict
-> from collections.abc import Hashable, Iterable
-> #
+
+`# from collections import defaultdict, Hashable, Iterable`
+
+`from collections import defaultdict`
+
+`from collections.abc import Hashable, Iterable`
+
+`#`
 
 ### b-fix：
 XXX\python3\Lib\site-packages\biom路径下
 biom中_filter.pyx修改如下：
 
 `# from collections import Iterable` 
+
 `from collections.abc import Hashable, Iterable` 
+
 `#`
+
+### c-fix：
+XXX\python3\Lib\site-packages\biom路径下，执行：
+
+`easycython.exe _filter.pyx`
 
 ***
 
